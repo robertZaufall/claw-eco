@@ -448,5 +448,11 @@
     "source": "https://www.google.com/s2/favicons?domain=zo.computer&sz=32",
     "sha256": "7e016b6dbef5611dc8e0e23e51e3e43a319e6e17aa4245098032abb3f556f087",
     "fallback": false
+  },
+  {
+    "file": "7dc1a7428ea2532318aa.png",
+    "source": "https://github.com/earendil-works.png?size=32",
+    "sha256": "d0b8e989163a234e51d0342ba384698f15012f5dfb0b5537bbd25e709bda10c8",
+    "fallback": false
   }
 ]
